@@ -38,7 +38,9 @@
 
   💬 Let's talk about **Frontend Development, Python, Firebase, and Open Source**
 
-  ⚡ Fun fact: **Game of Thrones' Night's Watch cloaks are made from IKEA rugs.**
+  ⚡ <div align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=16&duration=2500&pause=1000&center=true&vCenter=true&width=600&lines=Fun+fact%3A+My+browser+has+too+many+tabs.;I+debug+with+console.log%28%29.;Coffee+%2B+Code+%3D+My+workflow.;Building+things+I+wish+existed." />
+</div>
 
 </div>
 
