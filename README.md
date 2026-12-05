@@ -15,7 +15,7 @@
 
 <div>
   <p style="font-family: Raleway; font-size: 50px; font-weight: 500;">
-    I turn ideas into digital experiences through code, creativity, and curiosity.
+    I turn .ideas into digital experiences through code, creativity, and curiosity.
     Passionate about frontend engineering, AI, and building products that solve
     real-world problems. I enjoy exploring what's possible with technology and
     bringing ambitious ideas to life.
